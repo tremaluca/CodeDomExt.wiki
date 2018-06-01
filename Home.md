@@ -1,4 +1,4 @@
-* [[Library structure]]
+* [[Introduction]]
 * [[Using an existing CodeGenerator]]
 * [[Helpers]]
 * [[Customize a CodeGenerator]]
